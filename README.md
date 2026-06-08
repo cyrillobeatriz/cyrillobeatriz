@@ -1,4 +1,4 @@
-# Hi, I'm Beatriz 👋
+# Hi, I'm Beatriz 
 
 Analytics Engineer focused on CRM data pipelines, customer retention, and BI — turning raw data into actionable insights that drive marketing decisions.
 
@@ -6,7 +6,7 @@ Currently building end-to-end data solutions with BigQuery, Python, and Looker S
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Data & Analytics**
 
@@ -24,7 +24,7 @@ Currently building end-to-end data solutions with BigQuery, Python, and Looker S
 
 ---
 
-## 🔭 What I'm working on
+## What I'm working on
 
 - CRM activation pipelines: BigQuery segmentation → REST API upsert
 - Retention & repurchase dashboards for large-scale e-commerce
@@ -33,14 +33,6 @@ Currently building end-to-end data solutions with BigQuery, Python, and Looker S
 
 ---
 
-## 📌 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [crm-activation-pipeline](https://github.com/cyrillobeatriz/crm-activation-pipeline) | BigQuery segments → CRM attribute upsert with batch processing & PII-safe logging | Python · BigQuery · REST API |
-
----
-
-## 📫 Let's connect
+## Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/beatriz-cyrillo)
